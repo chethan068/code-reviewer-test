@@ -7,6 +7,7 @@ public class Test {
                 // This is a complex block that the model might flag
                 if (items.get(i).length() > 10) {
                      System.out.println("Processing long item: " + items.get(i));
+                     System.out.println("Item has been processed.");
                 }
             }
         }
